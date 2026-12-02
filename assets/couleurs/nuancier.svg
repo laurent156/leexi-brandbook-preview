@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="944" viewBox="0 0 1160 944">
+<rect width="1160" height="944" fill="#ffffff"/>
+<style>text{font-family:Inter,Arial,sans-serif}</style>
+<rect x="24" y="24" width="260" height="150" rx="10" fill="#201c4a" stroke="#e2e4ef"/>
+<text x="24" y="198" font-size="15" font-weight="600" fill="#201c4a">brand/night</text>
+<text x="24" y="218" font-size="14" fill="#475569">#201c4a</text>
+<rect x="308" y="24" width="260" height="150" rx="10" fill="#03163f" stroke="#e2e4ef"/>
+<text x="308" y="198" font-size="15" font-weight="600" fill="#201c4a">brand/deep</text>
+<text x="308" y="218" font-size="14" fill="#475569">#03163f</text>
+<rect x="592" y="24" width="260" height="150" rx="10" fill="#050020" stroke="#e2e4ef"/>
+<text x="592" y="198" font-size="15" font-weight="600" fill="#201c4a">brand/abyss</text>
+<text x="592" y="218" font-size="14" fill="#475569">#050020</text>
+<rect x="876" y="24" width="260" height="150" rx="10" fill="#4ade80" stroke="#e2e4ef"/>
+<text x="876" y="198" font-size="15" font-weight="600" fill="#201c4a">brand/green</text>
+<text x="876" y="218" font-size="14" fill="#475569">#4ade80</text>
+<rect x="24" y="254" width="260" height="150" rx="10" fill="#564be0" stroke="#e2e4ef"/>
+<text x="24" y="428" font-size="15" font-weight="600" fill="#201c4a">brand/violet</text>
+<text x="24" y="448" font-size="14" fill="#475569">#564be0</text>
+<rect x="308" y="254" width="260" height="150" rx="10" fill="#4a3bd6" stroke="#e2e4ef"/>
+<text x="308" y="428" font-size="15" font-weight="600" fill="#201c4a">brand/indigo</text>
+<text x="308" y="448" font-size="14" fill="#475569">#4a3bd6</text>
+<rect x="592" y="254" width="260" height="150" rx="10" fill="#2d304b" stroke="#e2e4ef"/>
+<text x="592" y="428" font-size="15" font-weight="600" fill="#201c4a">brand/graphite</text>
+<text x="592" y="448" font-size="14" fill="#475569">#2d304b</text>
+<rect x="876" y="254" width="260" height="150" rx="10" fill="#ffffff" stroke="#e2e4ef"/>
+<text x="876" y="428" font-size="15" font-weight="600" fill="#201c4a">neutral/white</text>
+<text x="876" y="448" font-size="14" fill="#475569">#ffffff</text>
+<rect x="24" y="484" width="260" height="150" rx="10" fill="#f3f4fb" stroke="#e2e4ef"/>
+<text x="24" y="658" font-size="15" font-weight="600" fill="#201c4a">neutral/mist</text>
+<text x="24" y="678" font-size="14" fill="#475569">#f3f4fb</text>
+<rect x="308" y="484" width="260" height="150" rx="10" fill="#e1e7fe" stroke="#e2e4ef"/>
+<text x="308" y="658" font-size="15" font-weight="600" fill="#201c4a">neutral/lavender</text>
+<text x="308" y="678" font-size="14" fill="#475569">#e1e7fe</text>
+<rect x="592" y="484" width="260" height="150" rx="10" fill="#475569" stroke="#e2e4ef"/>
+<text x="592" y="658" font-size="15" font-weight="600" fill="#201c4a">neutral/slate</text>
+<text x="592" y="678" font-size="14" fill="#475569">#475569</text>
+<rect x="876" y="484" width="260" height="150" rx="10" fill="#1e293b" stroke="#e2e4ef"/>
+<text x="876" y="658" font-size="15" font-weight="600" fill="#201c4a">neutral/ink</text>
+<text x="876" y="678" font-size="14" fill="#475569">#1e293b</text>
+<rect x="24" y="714" width="260" height="150" rx="10" fill="#e5484d" stroke="#e2e4ef"/>
+<text x="24" y="888" font-size="15" font-weight="600" fill="#201c4a">support/alert</text>
+<text x="24" y="908" font-size="14" fill="#475569">#e5484d</text>
+</svg>

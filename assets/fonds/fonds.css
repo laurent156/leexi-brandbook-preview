@@ -1,0 +1,21 @@
+/* Fonds Leexi — équivalents CSS des SVG de ce dossier.
+   Les SVG restent la référence exacte ; le CSS sert quand on peint un fond
+   directement en HTML plutôt que d'y poser une image. */
+
+:root {
+  /* Fonds unis */
+  --leexi-fond-night:     #201c4a;
+  --leexi-fond-deep:      #03163f;
+  --leexi-fond-mist:      #f3f4fb;
+  --leexi-fond-lavender:  #e1e7fe;
+  --leexi-fond-blanc:     #ffffff;
+
+  /* Dégradés linéaires — valeurs exactes */
+  --leexi-degrade-nuit-profonde: linear-gradient(180deg, #201c4a 0%, #03163f 100%);
+  --leexi-degrade-energie:       linear-gradient(118deg, #2d304b 24%, #4a3bd6 90%);
+
+  /* Halos — approximations du flou gaussien de Figma.
+     Pour un rendu fidèle au pixel, utiliser degrade-halo.svg et degrade-clair.svg. */
+  --leexi-degrade-halo:  radial-gradient(circle at 50% 50%, rgba(86, 75, 224, 0.6) 0%, rgba(86, 75, 224, 0) 62%), #050020;
+  --leexi-degrade-clair: radial-gradient(circle at 88% 28%, rgba(86, 75, 224, 0.13) 0%, rgba(86, 75, 224, 0) 70%), #f3f4fb;
+}

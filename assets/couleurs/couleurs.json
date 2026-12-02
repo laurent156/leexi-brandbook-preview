@@ -1,0 +1,15 @@
+{
+  "brand/night": "#201c4a",
+  "brand/deep": "#03163f",
+  "brand/abyss": "#050020",
+  "brand/green": "#4ade80",
+  "brand/violet": "#564be0",
+  "brand/indigo": "#4a3bd6",
+  "brand/graphite": "#2d304b",
+  "neutral/white": "#ffffff",
+  "neutral/mist": "#f3f4fb",
+  "neutral/lavender": "#e1e7fe",
+  "neutral/slate": "#475569",
+  "neutral/ink": "#1e293b",
+  "support/alert": "#e5484d"
+}

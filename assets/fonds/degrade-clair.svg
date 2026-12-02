@@ -1,0 +1,17 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Fond / D&#195;&#169;grad&#195;&#169;">
+<g id="D&#195;&#169;grad&#195;&#169;=Clair" clip-path="url(#clip0_1_34)">
+<rect width="1920" height="1080" fill="#F3F4FB"/>
+<circle id="Halo" opacity="0.22" cx="1688.5" cy="302.5" r="977.5" fill="url(#paint0_radial_1_34)"/>
+</g>
+</g>
+<defs>
+<radialGradient id="paint0_radial_1_34" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1688.5 302.5) scale(977.5)">
+<stop stop-color="#564BE0" stop-opacity="0.6"/>
+<stop offset="1" stop-color="#564BE0" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="clip0_1_34">
+<rect width="1920" height="1080" fill="white"/>
+</clipPath>
+</defs>
+</svg>

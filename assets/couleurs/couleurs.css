@@ -1,0 +1,16 @@
+/* Les 13 couleurs du brandbook Leexi (collection Figma « Leexi / Brand »). */
+:root {
+  --leexi-night: #201c4a;
+  --leexi-deep: #03163f;
+  --leexi-abyss: #050020;
+  --leexi-green: #4ade80;
+  --leexi-violet: #564be0;
+  --leexi-indigo: #4a3bd6;
+  --leexi-graphite: #2d304b;
+  --leexi-white: #ffffff;
+  --leexi-mist: #f3f4fb;
+  --leexi-lavender: #e1e7fe;
+  --leexi-slate: #475569;
+  --leexi-ink: #1e293b;
+  --leexi-alert: #e5484d;
+}
